@@ -1,0 +1,16 @@
+Student AI Declaration – draft for student review
+
+Student name: Mohammed Badr Eldin
+Student ID: 202502010003
+Course: BIT1123 – Object-Oriented Programming
+
+AI tool used: ChatGPT
+Purpose of use: Explanation of tutorial requirements; drafting example Java code; preparing README and reflective report.
+Student responsibilities before submission:
+1. Compile and run every Java program.
+2. Check that the outputs match the worksheet requirements.
+3. Edit the work and ensure you can explain each class and method.
+4. Follow the exact declaration table/template provided by the lecturer or Moodle.
+5. Do not claim that code was tested unless you have actually tested it.
+
+This is a draft declaration summary, not a replacement for the official university declaration table.
